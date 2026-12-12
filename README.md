@@ -1,7 +1,7 @@
 # 🏄‍♂️ Salim Hamisi
 ---
 
-**`System Administrator | Software Developer`**
+**`Network Engineer | System Administrator`**
 
 I’m a **System Administrator** with hands-on experience in Windows Server, Active Directory, Group Policy, endpoint management, and enterprise infrastructure. I’m passionate about building secure, well-managed environments and turning infrastructure challenges into practical solutions. I also have a background in **Python/Django and MERN development**, enabling me to bridge infrastructure and software development. I enjoy building enterprise labs, automating tasks, and continuously expanding my technical skills.
 
